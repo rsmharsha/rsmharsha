@@ -7,12 +7,12 @@ Welcome to my repo-verse 🚀
 ---
 
 ## 🎯 My Current Focus  
-- **Java** ☕ – Strengthening core OOP fundamentals before moving into advanced concepts.  
-- **JavaScript (revision)** 🔄 – Revisiting the basics to prepare for a deeper dive into **Node.js**.  
-- **Node.js** 🌐 – Building scalable backend services and real-world applications.  
-- **Go (soon)** 🐹 – Planning to explore this efficient language for concurrency and performance.  
-- **Operating Systems** 🖥️ – Studying the building blocks that power modern software systems.  
-- **Open Source** 🌍 – Preparing to contribute and collaborate with the community on impactful projects.  
+* **Java** ☕ – Strengthening core OOP fundamentals before moving into advanced concepts.
+* **Python** 🐍 – Deepening my understanding of backend development, clean architecture, and practical problem-solving.
+* **FastAPI** ⚡ – Building modern APIs and scalable backend applications with Python.
+* **System Design** 🏗️ – Learning how to design scalable, reliable, and efficient software systems.
+* **Open Source** 🌍 – Preparing to contribute and collaborate with the community on impactful projects.
+
 
 ---
 
